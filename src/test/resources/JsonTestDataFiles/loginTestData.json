@@ -1,0 +1,36 @@
+{
+  "validUserData": {
+    "loginEmail": "hajer@gmail.com",
+    "loginPassword": "hh12345.123"
+  },
+  "invalidUserData": {
+    "loginEmail": "Locked@gmail.com",
+    "loginPassword": "123"
+  },
+  "AssertionData": {
+    "loginTitle": "Login to your account",
+    "loginErrorMessage": "Your email or password is incorrect!",
+    "accountDeletionMessage": "ACCOUNT DELETED!"
+  },
+  "userSignupData": {
+    "userName": "Hajer",
+    "email": "hajer@gmail.com",
+    "title": "Mrs",
+    "password": "hh12345.123",
+    "birthDay": "1",
+    "birthMonth": "September",
+    "birthYear": "2003",
+    "firstName": "Hajer",
+    "firstChoice": "true",
+    "secondChoice": "true",
+    "lastName": "Essam",
+    "company": "abc",
+    "mobileNumber": "123456789",
+    "address": "Street address, P.O. Box, Company name",
+    "address2": "Street address, P.O. Box, Company name",
+    "country": "Canada",
+    "state": "Canada",
+    "city": "Toronto",
+    "zipCode": "12345"
+  }
+}
