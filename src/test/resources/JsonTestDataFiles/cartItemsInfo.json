@@ -1,0 +1,20 @@
+{
+  "item1":{
+    "name": "Blue Top",
+    "price": "Rs. 500",
+    "quantity": "1",
+    "totalPrice": "Rs. 500"
+  },
+  "item2":{
+    "name": "Men Tshirt",
+    "price": "Rs. 400",
+    "quantity": "1",
+    "totalPrice": "Rs. 400"
+  },
+  "extraItem": {
+    "name": "Blue Top",
+    "price": "Rs. 500",
+    "quantity": "4",
+    "totalPrice": "Rs. 2000"
+    }
+}
