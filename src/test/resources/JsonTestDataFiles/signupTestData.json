@@ -3,7 +3,7 @@
     "userName": "Hajer",
     "email": "hajer@gmail.com",
     "title": "Mrs",
-    "password": "hh12345.123",
+    "password": "hh",
     "birthDay": "1",
     "birthMonth": "September",
     "birthYear": "2003",
@@ -24,6 +24,7 @@
     "signupTitle": "New User Signup!",
     "signupFormTitle": "ENTER ACCOUNT INFORMATION",
     "accountCreationMessage": "ACCOUNT CREATED!",
-    "accountDeletionMessage": "ACCOUNT DELETED!"
+    "accountDeletionMessage": "ACCOUNT DELETED!",
+    "signupErrorMessage": "Email Address already exist!"
   }
 }

@@ -29,13 +29,27 @@ public class JsonFileManager {
 
     public String getTestData(String jsonPath) {
         String testData = "";
+        String FinaltestData = "";
+
         try {
             testData = JsonPath.read(jsonReader, jsonPath);
+            String timestamp = TestDataContext.getTimestamp();
+
+            if(jsonPath.endsWith(".email")){
+                String[] parts = testData.split("@");
+                FinaltestData = parts[0] + "_" + timestamp + "@" + parts[1];
+            }
+            else if(jsonPath.endsWith(".userName") || jsonPath.endsWith(".password")){
+                FinaltestData = testData+ "_" + timestamp;
+            }
+            else{
+                FinaltestData = testData;
+            }
+
         } catch (PathNotFoundException e) {
             e.printStackTrace();
             Assert.fail("No results for json path: '" + jsonPath + "' in the json file: '" + this.jsonFilePath + "'");
         }
-        return testData;
+        return FinaltestData;
     }
-
 }

@@ -1,11 +1,11 @@
 {
   "validUserData": {
-    "loginEmail": "hajer@gmail.com",
-    "loginPassword": "hh12345.123"
+    "email": "hajer@gmail.com",
+    "password": "hh12345.123"
   },
   "invalidUserData": {
-    "loginEmail": "Locked@gmail.com",
-    "loginPassword": "123"
+    "email": "Locked@gmail.com",
+    "password": "123"
   },
   "AssertionData": {
     "loginTitle": "Login to your account",
@@ -16,7 +16,7 @@
     "userName": "Hajer",
     "email": "hajer@gmail.com",
     "title": "Mrs",
-    "password": "hh12345.123",
+    "password": "hh",
     "birthDay": "1",
     "birthMonth": "September",
     "birthYear": "2003",
