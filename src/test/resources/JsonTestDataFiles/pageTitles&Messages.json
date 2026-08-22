@@ -1,0 +1,42 @@
+{
+  "allProductsPage": {
+    "title": "ALL PRODUCTS",
+    "dressesTitle": "WOMEN - DRESS PRODUCTS",
+    "tshirtsTitle": "MEN - TSHIRTS PRODUCTS",
+    "searchTitle": "SEARCHED PRODUCTS",
+    "sidebar1stSection": "CATEGORY",
+    "sidebar2ndSection": "BRANDS",
+    "poloTitle": "BRAND - POLO PRODUCTS",
+    "H&MTitle": "BRAND - H&M PRODUCTS",
+    "productName": "Blue Top"
+  },
+  "productDetailsPage": {
+    "reviewSectionTitle": "WRITE YOUR REVIEW",
+    "reviewerName": "hajer",
+    "reviewerMail": "hajer@example.com",
+    "review": "Test review",
+    "reviewSuccessMessage": "Thank you for your review."
+  },
+  "homePage":{
+    "subscribedEmail": "hana@example.com",
+    "subscriptionSuccessMessage": "You have been successfully subscribed!",
+    "subscribtion": "SUBSCRIPTION",
+    "topText": "Full-Fledged practice website for Automation Engineers"
+  },
+  "contactUsPage":{
+    "formTitle": "GET IN TOUCH",
+    "successMessage": "Success! Your details have been submitted successfully."
+  },
+  "testCasesPage": {
+    "title": "TEST CASES"
+  },
+  "paymentPage":{
+    "confirmationSuccessMessage": "ORDER PLACED!"
+  },
+  "deletedAccountPage": {
+    "accountDeletionMessage": "ACCOUNT DELETED!"
+  },
+  "cartPage": {
+    "emptyCart": "Cart is empty!"
+  }
+}
